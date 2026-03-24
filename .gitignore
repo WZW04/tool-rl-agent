@@ -1,0 +1,18 @@
+# 模型权重（太大，不上传）
+sft_model/
+grpo_model/
+*.bin
+*.safetensors
+
+# 缓存
+__pycache__/
+.ipynb_checkpoints/
+wandb/
+
+# 数据（可选，如果数据集较大）
+# data_train.jsonl
+# data_val.jsonl
+
+# 系统文件
+.DS_Store
+Thumbs.db

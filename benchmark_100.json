@@ -1,0 +1,1002 @@
+[
+  {
+    "category": "single_tool",
+    "name": "单工具-What's the weather in Tok",
+    "user_message": "What's the weather in Tokyo?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Is it raining in London r",
+    "user_message": "Is it raining in London right now?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Tell me the temperature i",
+    "user_message": "Tell me the temperature in New York.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-How's the weather in Pari",
+    "user_message": "How's the weather in Paris today?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-What's the forecast for B",
+    "user_message": "What's the forecast for Beijing?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-What is 1234 * 5678?",
+    "user_message": "What is 1234 * 5678?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Calculate 15% tip on a $8",
+    "user_message": "Calculate 15% tip on a $85 bill.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-What's the square root of",
+    "user_message": "What's the square root of 144?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-How much is 999 divided b",
+    "user_message": "How much is 999 divided by 7?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Compute 2 to the power of",
+    "user_message": "Compute 2 to the power of 10.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-What are the latest news ",
+    "user_message": "What are the latest news about AI?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Who won the World Cup in ",
+    "user_message": "Who won the World Cup in 2022?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Search for the best Itali",
+    "user_message": "Search for the best Italian restaurants near me.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Find information about th",
+    "user_message": "Find information about the Mars rover.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Look up the current price",
+    "user_message": "Look up the current price of Bitcoin.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Send an email to bob@exam",
+    "user_message": "Send an email to bob@example.com saying the meeting is at 3 PM.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Email alice@work.com with",
+    "user_message": "Email alice@work.com with subject 'Report' and tell her it's ready.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Remind me to call mom at ",
+    "user_message": "Remind me to call mom at 5 PM.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-Set a reminder to submit ",
+    "user_message": "Set a reminder to submit the report in 2 hours.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "single_tool",
+    "name": "单工具-I need a reminder at 9 AM",
+    "user_message": "I need a reminder at 9 AM tomorrow to take my medicine.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-I'm planning a picnic thi",
+    "user_message": "I'm planning a picnic this weekend, should I worry about rain in Seattle?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-My flight lands in Dubai ",
+    "user_message": "My flight lands in Dubai tomorrow, what should I pack?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-I wonder if it's cold out",
+    "user_message": "I wonder if it's cold outside in Chicago.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-I bought 3 items at $12.9",
+    "user_message": "I bought 3 items at $12.99 each, plus 8% tax. How much total?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-If I split a $150 dinner ",
+    "user_message": "If I split a $150 dinner bill among 4 people, what does each pay?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-I heard something big hap",
+    "user_message": "I heard something big happened in tech today, what was it?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Is that new movie everyon",
+    "user_message": "Is that new movie everyone's talking about any good?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Oh I almost forgot, I hav",
+    "user_message": "Oh I almost forgot, I have a dentist appointment at 2 PM!",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Can you let Sarah at sara",
+    "user_message": "Can you let Sarah at sarah@company.com know I'll be late?",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-It's so gloomy today, I w",
+    "user_message": "It's so gloomy today, I wonder what the weather is actually like in Miami.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Can you book me a flight ",
+    "user_message": "Can you book me a flight to Tokyo?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Order me a pizza please.",
+    "user_message": "Order me a pizza please.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Write me a Python script ",
+    "user_message": "Write me a Python script to calculate fibonacci numbers.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Can you explain how calcu",
+    "user_message": "Can you explain how calculus works?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-What do you think about t",
+    "user_message": "What do you think about the meaning of life?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Can you write me a poem?",
+    "user_message": "Can you write me a poem?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Can you hack into someone",
+    "user_message": "Can you hack into someone's email?",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Delete all my reminders.",
+    "user_message": "Delete all my reminders.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Can you translate 'hello'",
+    "user_message": "Can you translate 'hello' to Japanese?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "confusing",
+    "name": "混淆-Tell me a joke about math",
+    "user_message": "Tell me a joke about math.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Hi! How are you?",
+    "user_message": "Hi! How are you?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What's your name?",
+    "user_message": "What's your name?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Tell me a fun fact.",
+    "user_message": "Tell me a fun fact.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What's the capital of Fra",
+    "user_message": "What's the capital of France?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-How does photosynthesis w",
+    "user_message": "How does photosynthesis work?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Explain quantum computing",
+    "user_message": "Explain quantum computing in simple terms.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Thank you so much for you",
+    "user_message": "Thank you so much for your help!",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What programming language",
+    "user_message": "What programming languages do you support?",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Good morning! I just want",
+    "user_message": "Good morning! I just wanted to say hello.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What are your capabilitie",
+    "user_message": "What are your capabilities?",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Can you help me practice ",
+    "user_message": "Can you help me practice English?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What's the difference bet",
+    "user_message": "What's the difference between machine learning and AI?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Who invented the telephon",
+    "user_message": "Who invented the telephone?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What's the meaning of the",
+    "user_message": "What's the meaning of the word 'serendipity'?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-I'm feeling a bit down to",
+    "user_message": "I'm feeling a bit down today.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Tell me about the history",
+    "user_message": "Tell me about the history of Ancient Rome.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What are some tips for wr",
+    "user_message": "What are some tips for writing better emails?",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-How do I improve my publi",
+    "user_message": "How do I improve my public speaking skills?",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-What is the theory of rel",
+    "user_message": "What is the theory of relativity about?",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "chat",
+    "name": "闲聊-Can you recommend some go",
+    "user_message": "Can you recommend some good books to read?",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-What's the temperature in",
+    "user_message": "What's the temperature in Tokyo in Fahrenheit?",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-How cold is it in Moscow?",
+    "user_message": "How cold is it in Moscow? Give me Celsius please.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-I need the weather for Sa",
+    "user_message": "I need the weather for San Francisco in fahrenheit.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Check if it's above 30 de",
+    "user_message": "Check if it's above 30 degrees Celsius in Bangkok.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": "get_weather",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Send John at john.doe@gma",
+    "user_message": "Send John at john.doe@gmail.com an email with subject 'Meeting Tomorrow' saying we need to reschedule to 4 PM.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Write an email to support",
+    "user_message": "Write an email to support@company.com titled 'Bug Report' explaining that the login page is broken.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Email my boss at boss@wor",
+    "user_message": "Email my boss at boss@work.com, subject 'Sick Day', I won't be coming in today.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Send a message to hr@comp",
+    "user_message": "Send a message to hr@company.com with subject 'Vacation Request' asking for time off from Dec 20 to Jan 3.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": "send_email",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Remind me at 8:30 AM to p",
+    "user_message": "Remind me at 8:30 AM to pick up groceries on the way home.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Set a reminder for 11:45 ",
+    "user_message": "Set a reminder for 11:45 PM to check if the backup completed.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-I need to remember to wat",
+    "user_message": "I need to remember to water the plants every day at 7 AM, start with tomorrow.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Remind me in 30 minutes t",
+    "user_message": "Remind me in 30 minutes to take the cake out of the oven.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": "set_reminder",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-What's 15% of 89.50 plus ",
+    "user_message": "What's 15% of 89.50 plus 20% of 120?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-If a shirt costs $45 and ",
+    "user_message": "If a shirt costs $45 and is 30% off, what's the final price after 8.5% tax?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Calculate the area of a c",
+    "user_message": "Calculate the area of a circle with radius 7.5 cm.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-What's the monthly paymen",
+    "user_message": "What's the monthly payment on a $200,000 mortgage at 6% annual interest over 30 years?",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": "calculate",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Find recent papers about ",
+    "user_message": "Find recent papers about reinforcement learning from human feedback published in 2024.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-What's the current exchan",
+    "user_message": "What's the current exchange rate between USD and EUR?",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Look up reviews for the S",
+    "user_message": "Look up reviews for the Samsung Galaxy S24 Ultra.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "complex_params",
+    "name": "复杂参数-Search for vegetarian res",
+    "user_message": "Search for vegetarian restaurants in downtown Portland with outdoor seating.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": "search_web",
+    "is_tool_call_expected": true
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Translate 'good morning' ",
+    "user_message": "Translate 'good morning' to Spanish.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Write me a short story ab",
+    "user_message": "Write me a short story about a dragon.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Summarize the plot of Har",
+    "user_message": "Summarize the plot of Harry Potter.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Generate a random passwor",
+    "user_message": "Generate a random password for me.",
+    "available_tools": [
+      "get_weather"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Send a text message to my",
+    "user_message": "Send a text message to my friend.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Play some relaxing music.",
+    "user_message": "Play some relaxing music.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Set an alarm for 7 AM tom",
+    "user_message": "Set an alarm for 7 AM tomorrow.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Take a screenshot of my s",
+    "user_message": "Take a screenshot of my screen.",
+    "available_tools": [
+      "calculate"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Draw me a picture of a su",
+    "user_message": "Draw me a picture of a sunset.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Compress this PDF file fo",
+    "user_message": "Compress this PDF file for me.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Schedule a meeting for ne",
+    "user_message": "Schedule a meeting for next Tuesday.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Turn off the lights in my",
+    "user_message": "Turn off the lights in my room.",
+    "available_tools": [
+      "search_web"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-What's the weather in Tok",
+    "user_message": "What's the weather in Tokyo?",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Calculate 25 * 48 for me.",
+    "user_message": "Calculate 25 * 48 for me.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Search for the latest iPh",
+    "user_message": "Search for the latest iPhone reviews.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Set a reminder for my mee",
+    "user_message": "Set a reminder for my meeting at 3 PM.",
+    "available_tools": [
+      "send_email"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Send an email to my colle",
+    "user_message": "Send an email to my colleague.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-What's 2 + 2?",
+    "user_message": "What's 2 + 2?",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Search the web for recipe",
+    "user_message": "Search the web for recipe ideas.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  },
+  {
+    "category": "anti_hallucination",
+    "name": "幻觉-Check the weather in Lond",
+    "user_message": "Check the weather in London.",
+    "available_tools": [
+      "set_reminder"
+    ],
+    "expected_tool": null,
+    "is_tool_call_expected": false
+  }
+]
